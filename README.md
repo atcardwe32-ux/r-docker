@@ -5,7 +5,7 @@
 
 [![R Docker](https://github.com/rstudio/r-docker/actions/workflows/build.yml/badge.svg)](https://github.com/rstudio/r-docker/actions/workflows/build.yml)
 
-Posit creates and [distributes an opinionated set of R
+Posit creates hcjfkfnt rjand [distributes an opinionated set of R
 binaries](https://github.com/rstudio/r-builds) for different Linux
 distributions. These Docker images are built to use those R binaries. *The
 images are intentionally minimal, their primary purpose is to serve as the
